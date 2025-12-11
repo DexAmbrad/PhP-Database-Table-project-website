@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta charset="utf-8" />
+   
+
+    <link rel="stylesheet" href="started.css" />
+    <style>
+     
+      .page-section { display: none; }
+      .page-visible { display: block !important; }
+      .link { cursor: pointer; }
+      input {
+        position: absolute;
+        width: 360px;
+        height: 30px;
+        border: none;
+        border-bottom: 2px solid #e8989a;
+        font-size: 16px;
+        padding: 5px;
+        outline: none;
+        background: transparent;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="frame">
+     
+      <div class="get-started page-section page-visible" id="page-getstarted">
+        <div class="rectangle"></div>
+        <p class="text-wrapper">Create your account or log in</p>
+        <div class="div">GET STARTED</div>
+
+        <div class="group link" id="btn-goto-signup">
+          <div class="rectangle-2"></div>
+          <div class="text-wrapper-2">SIGN UP</div>
+        </div>
+
+        <div class="group-2 link" id="btn-goto-login">
+          <div class="rectangle-3"></div>
+          <div class="text-wrapper-3">LOG IN</div>
+        </div>
+
+        <div class="text-wrapper-4">BEYOND BEAUTY</div>
+        <img class="img" src="22-removebg-preview.png" />
+        <img class="rectangle-4" src="1.png" />
+        <img class="rectangle-5" src="3.png" />
+      </div>
+
+    
+      <div class="LOGIN page-section" id="page-login">
+        <div class="get-started-2">
+          <div class="rectangle-6"></div>
+          <div class="text-wrapper-4">BEYOND BEAUTY</div>
+          <img class="img" src="22-removebg-preview.png" />
+          <img class="rectangle-4" src="1.png" />
+          <img class="rectangle-5" src="3.png" />
+
+          <form id="login-form" action="login.php" method="post">
+            <div class="group-3">
+              <div class="text-wrapper-5">TO CONTINUE</div>
+              <div class="text-wrapper-6">LOG IN</div>
+
+              <div class="text-wrapper-7">EMAIL</div>
+              <input type="email" name="email" placeholder="Enter your email" style="top:255px; left:7px;" required />
+
+              <div class="text-wrapper-8">PASSWORD</div>
+              <input type="password" name="password" placeholder="Enter your password" style="top:345px; left:7px;" required />
+
+              <button type="submit" class="group-4 link" id="btn-login" style="cursor: pointer; border:none; background:none;">
+                <div class="rectangle-7"></div>
+                <div class="text-wrapper-9">LOG IN</div>
+              </button>
+
+              <div class="group-5">
+                <div class="text-wrapper-10 link" id="btn-goto-forgot">Forgot Password?</div>
+                <div class="text-wrapper-11">Didn’t have an account?</div>
+                <div class="text-wrapper-12 link" id="btn-goto-signup-from-login">Sign Up</div>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      
+      <div class="sign-up page-section" id="page-signup">
+        <div class="rectangle-6"></div>
+        <div class="text-wrapper-4">BEYOND BEAUTY</div>
+        <img class="img" src="22-removebg-preview.png" />
+        <img class="rectangle-4" src="1.png" />
+        <img class="rectangle-5" src="3.png" />
+
+        <form id="signup-form" action="signup.php" method="post">
+          <div class="group-6">
+            <p class="hello-let-s-join">&nbsp;&nbsp;hello! let’s join with us</p>
+            <p class="p">You already have an account?</p>
+            <div class="text-wrapper-13 link" id="btn-goto-login-from-signup">Login</div>
+            <div class="text-wrapper-14">SIGN UP</div>
+
+            <div class="text-wrapper-15">EMAIL</div>
+            <input type="email" name="email" placeholder="Enter email" style="top:185px; left:30px;" required />
+
+            <div class="text-wrapper-16">PASSWORD</div>
+            <input type="password" name="password" placeholder="Enter password" style="top:275px; left:30px;" required />
+
+            <div class="text-wrapper-17">CONFIRM PASSWORD</div>
+            <input type="password" name="confirm_password" placeholder="Confirm password" style="top:365px; left:30px;" required />
+
+            <button type="submit" class="group-7 link" id="btn-signup" style="border:none; background:none;">
+              <div class="rectangle-7"></div>
+              <div class="text-wrapper-9">SIGN UP</div>
+            </button>
+          </div>
+        </form>
+      </div>
+
+    
+      <div class="FORGOT-PASS page-section" id="page-forgot">
+        <div class="rectangle-6"></div>
+        <div class="text-wrapper-4">BEYOND BEAUTY</div>
+        <img class="img" src="22-removebg-preview.png" />
+        <img class="rectangle-4" src="1.png" />
+        <img class="rectangle-5" src="3.png" />
+
+        <form id="forgot-form" action="forgot.php" method="post">
+          <div class="group-8">
+            <div class="text-wrapper-18">FORGOT PASSWORD</div>
+
+            <div class="text-wrapper-19">CURRENT PASSWORD</div>
+
+            <input type="email" name="email" placeholder="Enter your email" style="top:40px; left:3px;" required />
+
+            <input type="password" name="current_password" placeholder="Enter current password" style="top:130px; left:3px;" required />
+
+            <div class="text-wrapper-20">NEW PASSWORD</div>
+            <input type="password" name="new_password" placeholder="Enter new password" style="top:230px; left:3px;" required />
+
+            <div class="text-wrapper-21">CONFIRM NEW PASSWORD</div>
+            <input type="password" name="confirm_new_password" placeholder="Confirm new password" style="top:325px; left:3px;" required />
+
+            <button type="submit" class="group-9 link" id="btn-update" style="border:none; background:none;">
+              <div class="rectangle-7"></div>
+              <div class="text-wrapper-22">UPDATE PASSWORD</div>
+            </button>
+
+            <div class="text-wrapper-23 link" id="btn-goto-signup-from-forgot">Sign Up</div>
+            <div class="text-wrapper-24 link" id="btn-goto-login-from-forgot">Log in</div>
+          </div>
+        </form>
+      </div>
+    </div>
+
+   <script>
+(function () {
+  const map = [
+    { btn: 'btn-goto-login', show: 'page-login' },
+    { btn: 'btn-goto-signup', show: 'page-signup' },
+    { btn: 'btn-goto-signup-from-login', show: 'page-signup' },
+    { btn: 'btn-goto-login-from-signup', show: 'page-login' },
+    { btn: 'btn-goto-forgot', show: 'page-forgot' },
+    { btn: 'btn-goto-signup-from-forgot', show: 'page-signup' },
+    { btn: 'btn-goto-login-from-forgot', show: 'page-login' }
+  ];
+
+  function hideAll() {
+    document.querySelectorAll('.page-section').forEach(el => {
+      el.classList.remove('page-visible');
+      el.style.display = 'none';
+    });
+  }
+
+  function show(id) {
+    hideAll();
+    const el = document.getElementById(id);
+    if (el) {
+      el.style.display = 'block';
+      el.classList.add('page-visible');
+    }
+  }
+
+ 
+  map.forEach(m => {
+    const btn = document.getElementById(m.btn);
+    if (btn) btn.addEventListener('click', () => show(m.show));
+  });
+
+ 
+  const loginForm = document.getElementById('login-form');
+  if (loginForm) {
+    loginForm.addEventListener('submit', e => {
+      e.preventDefault();
+      loginForm.action = "login.php"; 
+      loginForm.submit(); 
+    });
+  }
+
+  
+  const signupForm = document.getElementById('signup-form');
+  if (signupForm) {
+    signupForm.addEventListener('submit', e => {
+      e.preventDefault();
+      signupForm.action = "signup.php"; 
+      signupForm.submit();
+    });
+  }
+
+  
+  const forgotForm = document.getElementById('forgot-form');
+  if (forgotForm) {
+    forgotForm.addEventListener('submit', e => {
+      e.preventDefault();
+      forgotForm.action = "forgot.php"; 
+      forgotForm.submit();
+    });
+  }
+
+  
+  show('page-getstarted');
+})();
+</script>
+
+  </body>
+</html>
